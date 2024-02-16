@@ -1,0 +1,4 @@
+## Quick Navigation
+
+- [Home](Wiki-Home-URL)
+- [Project Documentation](https://github.com/CMPUT301W24T18/EventLinkQR/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
