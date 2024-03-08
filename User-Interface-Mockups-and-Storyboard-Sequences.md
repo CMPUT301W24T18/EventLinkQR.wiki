@@ -15,4 +15,4 @@ View detailed UI mockups to understand the visual and interactive aspects of the
 
 Explore the storyboard sequences to grasp the narrative and flow of interactions within the project by just following the link below.
 
-[Download Storyboard Sequences PDF](https://github.com/CMPUT301W24T18/EventLinkQR/blob/main/user_interface/storyboard_sequence.pdf)
+[Download Storyboard Sequences PDF](https://github.com/CMPUT301W24T18/EventLinkQR/blob/main/user_interface/Storyboard%20Sequence%20Part%203.pdf)
