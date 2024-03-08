@@ -11,7 +11,7 @@ View detailed UI mockups to understand the visual and interactive aspects of the
 
 ## Storyboard Sequences
 
-![Storyboard Sequence](https://github.com/CMPUT301W24T18/EventLinkQR/assets/90409929/2833c727-21a8-4f76-bafc-cd104cd53d8b)
+![Storyboard Sequence Part 3](https://github.com/CMPUT301W24T18/EventLinkQR/assets/90409929/74a35a64-9245-4474-8f0c-fc2f39b53a56)
 
 Explore the storyboard sequences to grasp the narrative and flow of interactions within the project by just following the link below.
 
