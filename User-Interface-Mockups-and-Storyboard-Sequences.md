@@ -12,6 +12,8 @@ Please download the Storyboard Sequences pdf to for better visual clarity.
 
 ## UI Mockups
 ![UI MOCKUP](https://github.com/CMPUT301W24T18/EventLinkQR/assets/90023580/8ebf82a7-ee0d-44a8-a64a-097c9f1720f2)
+
+Please download the UI Mockups pdf to for better visual clarity.
 [UI MOCKUP Part 4_compressed.pdf](https://github.com/CMPUT301W24T18/EventLinkQR/files/14910403/UI.MOCKUP.Part.4_compressed.pdf)
 
 
