@@ -3,7 +3,8 @@
 Welcome to the design documentation for our project. Here, you can preview and download our UI Mockups and Storyboard Sequences.
 
 ## Storyboard Sequences
-![Storyboard Sequences](https://github.com/CMPUT301W24T18/EventLinkQR/assets/90023580/da3418fc-a630-41f7-8127-a60bcd080191)
+![Group 5](https://github.com/CMPUT301W24T18/EventLinkQR/assets/90023580/3c85bee0-6072-441a-b556-37f617f4467f)
+
 
 
 ## UI Mockups
